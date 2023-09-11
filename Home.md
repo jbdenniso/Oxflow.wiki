@@ -8,8 +8,9 @@
 
 ## EEG
 In order to identify sleep stages during MRI scanning we simultaneously collect EEG measurements.
-Link to a page describing how to attach eeg cap etc.
+[EEG-procedures page](https://github.com/jbdenniso/Oxflow/wiki/EEG-set-up)
 
 ## MRI
 # Data Analysis
 Link to a page describing the MRI scanning workflow.
+MRI procedures page
